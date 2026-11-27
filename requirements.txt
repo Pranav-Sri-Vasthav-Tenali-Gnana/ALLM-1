@@ -19,3 +19,5 @@ matplotlib             # paper figure (optional)
 # dev
 pytest
 httpx                  # FastAPI TestClient
+
+# Deploying to Modal (optional): pip install modal
